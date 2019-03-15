@@ -68,8 +68,6 @@ IRSA serves the COSMOS archive using the following search methods:
 <li> Advanced search on only the larger <a href="/applications/Gator">catalogs</a>, using Gator </li>
 </ul>
 
----
-
 <h4>Cassata Morphology Catalog v1.1 Column Definitions</h4>
 <p>Gator serves the <b>Cassata Morphology Catalog v1.1</b> (18 columns [13 delivered + 5 IRSA-created], 232,022 data rows).  The column descriptions can be found below.  
 </p>
