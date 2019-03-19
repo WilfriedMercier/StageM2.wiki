@@ -396,8 +396,6 @@ in the proximity of a bright source.
         content=
         "HTML Tidy for Solaris (vers 1 September 2005), see www.w3.org" />
 
-  <title>Zurich Structure &amp; Morphology Catalog v1.0 Definitions</title>
-
 <link rel="stylesheet" type="text/css" media="screen,projection" href="/style.css" />
 <link rel="stylesheet" type="text/css" media="print" href="/print_style.css" />
 <link rel="stylesheet" type="text/css" media="screen,projection" href="/ui.css" />
