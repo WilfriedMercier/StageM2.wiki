@@ -22,6 +22,12 @@ Group | Number | Catalog R_{1/2} (px) | OII diameter (px) | Visible structure ? 
 32-M1 | 229 | 9.6 | 7 | Yes | No | Yes | Yes | Yes | No | No |
 32-M2 | 233 | 11.4 | 11.5 | Yes | Yes | | Yes | Yes | No | No |
 32-M3 | 239 | 10.3 | 9.5 | Yes | Yes | | Yes | Yes | No | No |
+32-M3 | 322 | 9.2 | 5 | Yes | No | Yes | Yes | Yes | No | No |
+32-M1 | 460 | 10.8 | | No | No | No | No | No | No | No |
+114 | 18 | 11.2 | 11 | Yes | Yes | | Yes | Yes | No | No |
+
+
+
 
 
 
