@@ -1,4 +1,4 @@
-Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ? | Notes
+Group | Number | Catalog R_{1/2} (px) | OII diameter (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ? | Notes
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 84-N | 11 | 8.4 | 5.5 | Yes | Yes | | Yes | Yes | No | No | 
 84 | 47 | 9.5 | 7 | Yes | Yes | | Yes | Yes | No | Yes |
@@ -17,6 +17,13 @@ Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole
 34_bs | 149 | 10.4 | 8 | Yes | No | No | Yes | Yes | Yes | Yes |
 79 | 14 | 11.4 | 10 | Yes | No | Yes | Yes | Yes | 
 79 | 52 | 10.8 | 17 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | size is that of the structure with both galaxies
+32-M3 | 9 | 8.5 | 11.5 | Yes | No | Yes | Yes | Yes | No | No |
+32-M2 | 176 | 11.4 | 11.5 | Yes | Yes | | Yes | Yes | No | No |
+32-M1 | 229 | 9.6 | 7 | Yes | No | Yes | Yes | Yes | No | No |
+32-M2 | 233 | 11.4 | 11.5 | Yes | Yes | | Yes | Yes | No | No |
+32-M3 | 239 | 10.3 | 9.5 | Yes | Yes | | Yes | Yes | No | No |
+
+
 
 
 
