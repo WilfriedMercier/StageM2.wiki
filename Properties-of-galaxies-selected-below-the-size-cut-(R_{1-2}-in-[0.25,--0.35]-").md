@@ -1,5 +1,5 @@
 Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ? | Notes
-:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
+:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 84-N | 11 | 8.4 | 5.5 | Yes | Yes | | Yes | Yes | No | No | 
 84 | 47 | 9.5 | 7 | Yes | Yes | | Yes | Yes | No | Yes |
 84 | 91 | 8.4 | 8.5 | Yes | Yes | | Yes | Yes | No | No |
