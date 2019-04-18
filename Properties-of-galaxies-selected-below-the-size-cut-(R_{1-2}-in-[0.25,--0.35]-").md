@@ -1,21 +1,28 @@
-Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Whole map before cleaning ? | Multiple structures ? | Multiple structures before cleaning ?
-:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
-84-N | 11 | 8.4 | 5.5 | Yes | Yes | Yes | Yes | Yes | No
-84 | 47 | 9.5 | 7 | Yes | Yes | Yes | Yes | Yes | Yes
-84 | 91 | 8.4 | 8.5 | Yes | Yes | Yes | Yes | Yes | No
-84 | 119 | 8.7 | 11 | Yes | Yes | Yes | Yes | Yes | No
-84 | 128 | 11.6 | 10 | Yes | Yes | Yes | Yes | Yes | No
-84 | 138 | 9.9 | 8.5 | Yes | Yes | Yes | Yes | No | No
-84 | 149 | 8.9 | 6.5 | Yes | Yes | No | Yes | Yes | Yes
-34_d | 81 | 10.1 | 6.5 | Yes | No | Yes | Yes | No | No
+Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ?
+:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
+84-N | 11 | 8.4 | 5.5 | Yes | Yes | | Yes | Yes | No | No
+84 | 47 | 9.5 | 7 | Yes | Yes | | Yes | Yes | No | Yes
+84 | 91 | 8.4 | 8.5 | Yes | Yes | | Yes | Yes | No | No
+84 | 119 | 8.7 | 11 | Yes | Yes | | Yes | Yes | No | No
+84 | 128 | 11.6 | 10 | Yes | Yes | | Yes | Yes | No | NO
+84 | 138 | 9.9 | 8.5 | Yes | No | Yes | Yes | Yes | No | No
+84 | 149 | 8.9 | 6.5 | Yes | Yes | | No | Yes | Yes | Yes
+34_d | 81 | 10.1 | 6.5 | Yes | No | No | Yes | Yes | No | No
+34_bs | 81 | 10.1 | 5.5 | Yes | No | No | Yes | Yes | No | No
+34_d | 104 | 11.3 | 10 | Yes | Yes | | Yes | Yes | No | No
+
+
+
 
 
 ## Additional notes on columns
 
 - visible structure : does the cleaned map seem to contain some kind of structure ?
-- complete structure : does the cleaned map seem to be missing data somewhere ?
 - whole map before cleaning : is the map before cleaning not missing any data ?
+- complete structure : if the map before cleaning is missing data, does the cleaned map seem to be missing data somewhere ? If *whole map before cleaning* is checked, this field has no value.
 - smooth structure : does the cleaned map visually contains at least one resolved galaxy ?
 - smooth structure before cleaning : does the map before cleaning visually contains at least one resolved galaxy ?
 - multiple structures : does the cleaned map seem to have multiple components ?
 - multiple structures before cleaning : does the map before cleaning seem to have multiple components ?
+
+__Note :__ a galaxy can have a visible structure even though it contains many holes and it does not have a smooth OII flux. Such a galaxy would have its *visible structure* flag checked but not its *smooth structure* one.
