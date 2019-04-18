@@ -1,15 +1,30 @@
-Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ?
+Group | Number | Catalog size (px) | OII size (px) | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ? | Notes
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
-84-N | 11 | 8.4 | 5.5 | Yes | Yes | | Yes | Yes | No | No
-84 | 47 | 9.5 | 7 | Yes | Yes | | Yes | Yes | No | Yes
-84 | 91 | 8.4 | 8.5 | Yes | Yes | | Yes | Yes | No | No
-84 | 119 | 8.7 | 11 | Yes | Yes | | Yes | Yes | No | No
-84 | 128 | 11.6 | 10 | Yes | Yes | | Yes | Yes | No | NO
-84 | 138 | 9.9 | 8.5 | Yes | No | Yes | Yes | Yes | No | No
-84 | 149 | 8.9 | 6.5 | Yes | Yes | | No | Yes | Yes | Yes
-34_d | 81 | 10.1 | 6.5 | Yes | No | No | Yes | Yes | No | No
-34_bs | 81 | 10.1 | 5.5 | Yes | No | No | Yes | Yes | No | No
-34_d | 104 | 11.3 | 10 | Yes | Yes | | Yes | Yes | No | No
+84-N | 11 | 8.4 | 5.5 | Yes | Yes | | Yes | Yes | No | No | 
+84 | 47 | 9.5 | 7 | Yes | Yes | | Yes | Yes | No | Yes |
+84 | 91 | 8.4 | 8.5 | Yes | Yes | | Yes | Yes | No | No |
+84 | 119 | 8.7 | 11 | Yes | Yes | | Yes | Yes | No | No |
+84 | 128 | 11.6 | 10 | Yes | Yes | | Yes | Yes | No | No |
+84 | 138 | 9.9 | 8.5 | Yes | No | Yes | Yes | Yes | No | No |
+84 | 149 | 8.9 | 6.5 | Yes | Yes | | No | Yes | Yes | Yes |
+34_d | 81 | 10.1 | 6.5 | Yes | No | No | Yes | Yes | No | No |
+34_bs | 81 | 10.1 | 5.5 | Yes | No | No | Yes | Yes | No | No |
+34_d | 104 | 11.3 | 10 | Yes | Yes | | Yes | Yes | No | No |
+34_bs | 104 | 11.3 | 10 | Yes | Yes | | Yes | Yes | No | No |
+34_d | 134 | 10.9 | 13.5 | Yes | Yes | | Yes | Yes | No | Yes | secondary galaxy (bottom left) has a low SNR
+34_bs | 134 | 10.9 | 13.5 | Yes | Yes | | Yes | Yes | No | Yes |
+34_d | 149 | 10.4 | 8 | Yes | No | No | Yes | Yes | Yes | Yes | upper galaxy is cut in half, size is that of the lower galaxy
+34_bs | 149 | 10.4 | 8 | Yes | No | No | Yes | Yes | Yes | Yes |
+79 | 14 | 11.4 | 10 | Yes | No | Yes | Yes | Yes | 
+79 | 52 | 10.8 | 17 | Yes | Yes | Yes | Yes | Yes | Yes | Yes | size is that of the structure with both galaxies
+
+
+
+
+
+
+
+
 
 
 
