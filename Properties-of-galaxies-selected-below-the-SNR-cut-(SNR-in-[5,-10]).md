@@ -1,4 +1,4 @@
-| *Group* | *Number* | *SNR* | *Visible structure ?* | *Whole map before cleaning ?* | *Complete structure ?* | *Smooth structure ?* | *Smooth structure before cleaning ?* | *Multiple structures ?* | *Multiple structures before cleaning ?* | *Comment*                                                                  |
+| Group | Number | SNR | Visible structure ? | Whole map before cleaning ? | Complete structure ? | Smooth structure ? | Smooth structure before cleaning ? | Multiple structures ? | Multiple structures before cleaning ? | Comment                                                                  |
 |-------|--------|-----|---------------------|-----------------------------|----------------------|--------------------|------------------------------------|-----------------------|---------------------------------------|--------------------------------------------------------------------------|
 | 84-N  | 75     | 5   | No                  | No                          |                      |                    |                                    | No                    |                                       |                                                                          |
 | 84    | 47     | 7   | Yes                 | Yes                         |                      | Yes                | Yes                                | No                    | Yes                                   |                                                                          |
@@ -46,3 +46,15 @@
 | 30_bs | 53     | 9   | Yes                 | No                          | Yes                  | Yes                | Yes                                | No                    | No                                    |                                                                          |
 | 30_d  | 200    | 7   | No                  | No                          |                      |                    |                                    |                       |                                       | galaxy is cut in half along the diagonal axis                            |
 | 30_bs | 200    | 7   | No                  | No                          |                      |                    |                                    |                       |                                       |                                                                          |
+
+## Additional notes on columns
+
+- visible structure : does the cleaned map seem to contain some kind of structure ?
+- whole map before cleaning : is the map before cleaning not missing any data ?
+- complete structure : if the map before cleaning is missing data, does the cleaned map seem to be missing data somewhere ? If *whole map before cleaning* is checked, this field has no value.
+- smooth structure : does the cleaned map visually contains at least one resolved galaxy ?
+- smooth structure before cleaning : does the map before cleaning visually contains at least one resolved galaxy ?
+- multiple structures : does the cleaned map seem to have multiple components ?
+- multiple structures before cleaning : does the map before cleaning seem to have multiple components ?
+
+__Note :__ a galaxy can have a visible structure even though it contains many holes and it does not have a smooth OII flux. Such a galaxy would have its *visible structure* flag checked but not its *smooth structure* one.
